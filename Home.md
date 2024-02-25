@@ -1,0 +1,2 @@
+Welcome to the es6 wiki!
+[https://cdn.discordapp.com/attachments/1005261417227759697/1211251337526906901/image.png?ex=65ed84b6&is=65db0fb6&hm=0ff66d34602a5a9716f41b86c2184ca230cd75f34c43fb9aa6d33de118b365e7&](code war)
